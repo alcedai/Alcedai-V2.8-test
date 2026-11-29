@@ -25,4 +25,5 @@ jobs:
         if: steps.v.outputs.changements != '0'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Veille : ${{ steps.v.outputs.changements }} page(s) modifiée(s)" --body-file veille/rapport.md
+        run: |
+          gh issue create --title "Veille - ${{ steps.v.outputs.changements }} page(s) modifiée(s)" --body-file veille/rapport.md
