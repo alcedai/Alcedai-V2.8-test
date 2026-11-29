@@ -1,8 +1,8 @@
 name: Veille des sources
 on:
   schedule:
-    - cron: '17 5 * * 1'   # chaque lundi vers 6 h (heure de Paris)
-  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
 permissions:
   contents: write
   issues: write
@@ -25,4 +25,4 @@ jobs:
         if: steps.v.outputs.changements != '0'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Veille : ${{ steps.v.outputs.changements }} page(s) source modifiée(s)" --body-file veille/rapport.md
+        run: gh issue create --title "Veille : ${{ steps.v.outputs.changements }} page(s) modifiée(s)" --body-file veille/rapport.md
