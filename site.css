@@ -286,5 +286,10 @@ body,body[data-acc]{--acc:#4DA3FF;--acc2:#7DBBFF;--accink:#04203F}
 @media(max-width:640px){.sf{flex-wrap:nowrap;gap:8px}.sf .in{flex:1 1 auto;min-width:0;padding:0 16px}.sf input{font-size:17px}.sf>.pill{padding:0 16px;min-height:56px;font-size:16px;flex:none}}
 @media(max-width:640px){#sug{right:auto;width:calc(100vw - 48px)}#sug a{flex-direction:column;gap:2px}#sug small{font-size:13px}.firstvisit{display:inline-block;line-height:1.4}}
 @media(max-width:640px){.firstvisit{border-radius:18px}}
+/* V2.10 : le rouge « À ne pas rater » suit l'étiquette, plus la position de la carte */
+.ess .ec:nth-child(2){box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.ess .ec:nth-child(2) .ico{background:#DDF1EE;color:var(--t)}.ess .ec:nth-child(2) .lab{color:var(--t)}
+.ess .ec:has(path[d="M12 4l9 16H3z"]){box-shadow:0 10px 30px rgba(0,0,0,.18),inset 5px 0 0 #D64545}
+.ess .ec:has(path[d="M12 4l9 16H3z"]) .ico{background:#FBE1E1;color:#A32020}.ess .ec:has(path[d="M12 4l9 16H3z"]) .lab{color:#A32020}
 
-.ver::after{content:'V2.9'}
+.ver::after{content:'V2.11'}

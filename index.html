@@ -43,7 +43,7 @@ res.addEventListener('click',function(e){var b=e.target.closest('[data-dom]');if
  var p='';try{p=localStorage.getItem('alc_profil')||''}catch(x){}if(p)apply(p);
  document.getElementById('prof').addEventListener('click',function(e){var b=e.target.closest('[data-p]');if(!b)return;var v=b.getAttribute('aria-pressed')==='true'?'':b.dataset.p;try{v?localStorage.setItem('alc_profil',v):localStorage.removeItem('alc_profil')}catch(x){}apply(v);if(!v)location.reload()})})();
 if(location.hash==='#recherche')setTimeout(function(){q.focus()},60);
-f.addEventListener('submit',function(e){e.preventDefault();show(q.value);history.replaceState(null,'','?q='+encodeURIComponent(q.value))});
+f.addEventListener('submit',function(e){e.preventDefault();show(q.value);history.replaceState(null,'','#q='+encodeURIComponent(q.value))});
 [].slice.call(document.querySelectorAll('.ex')).forEach(function(b){b.addEventListener('click',function(){q.value=b.textContent;show(q.value)})});
-var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;show(p)}
+var p=new URLSearchParams(location.search).get('q')||(location.hash.indexOf('#q=')===0?decodeURIComponent(location.hash.slice(3)):null);if(p){q.value=p;show(p)}
 q.addEventListener('focus',load,{once:true});})();</script></body></html>
