@@ -1,0 +1,28 @@
+name: Veille des sources
+on:
+  schedule:
+    - cron: '17 5 * * 1'   # chaque lundi vers 6 h (heure de Paris)
+  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+permissions:
+  contents: write
+  issues: write
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comparer les pages sources
+        id: v
+        run: python3 veille/veille.py
+      - name: Enregistrer les nouvelles empreintes
+        run: |
+          git config user.name "veille-alcedai"
+          git config user.email "veille@users.noreply.github.com"
+          git add veille/empreintes.json veille/rapport.md
+          git commit -m "Veille des sources $(date +%F)" || echo "rien à enregistrer"
+          git push
+      - name: Ouvrir une alerte si des pages ont changé
+        if: steps.v.outputs.changements != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Veille : ${{ steps.v.outputs.changements }} page(s) source modifiée(s)" --body-file veille/rapport.md
