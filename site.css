@@ -292,4 +292,4 @@ body,body[data-acc]{--acc:#4DA3FF;--acc2:#7DBBFF;--accink:#04203F}
 .ess .ec:has(path[d="M12 4l9 16H3z"]){box-shadow:0 10px 30px rgba(0,0,0,.18),inset 5px 0 0 #D64545}
 .ess .ec:has(path[d="M12 4l9 16H3z"]) .ico{background:#FBE1E1;color:#A32020}.ess .ec:has(path[d="M12 4l9 16H3z"]) .lab{color:#A32020}
 
-.ver::after{content:'V2.13'}
+.ver::after{content:'V2.14'}
