@@ -1,8 +1,21 @@
-# Veille des sources du 2026-11-29
+# Veille des sources du 2026-11-30
 
-Premier passage : 284 pages enregistrées comme point de départ. Les changements seront signalés à partir du prochain passage.
+**Pages modifiées : 11** · pages inaccessibles : 46 · pages suivies : 331
 
-**Pages modifiées : 0** · pages inaccessibles : 47 · pages suivies : 331
+## Pages qui ont changé
+Relire les fiches qui citent ces pages.
+
+- https://caf.fr/allocataires/actualites/la-caf-et-vous/ma-vie-evolue-ma-declaration-aussi
+- https://caf.fr/allocataires/caf-de-la-drome/offre-de-service/thematique-libre/votre-vie-evolue-pensez-signaler-vos-changements
+- https://caf.fr/allocataires/caf-des-pyrenees-orientales/offre-de-service/thematiques-autres/les-bons-reflexes-pour-beneficier-de-vos-justes-droits
+- https://caf.fr/allocataires/caf-du-var/offre-de-service/logement/je-suis-etudiant-etou-apprenti/les-etapes-cles-pour-faire-sa-demande-d-aide-au-logement
+- https://caf.fr/allocataires/caf-du-var/offre-de-service/vie-professionnelle/je-declare-mes-ressources
+- https://caf.fr/professionnels/offres-et-services/caf-des-alpes-maritimes/partenaires-locaux/newsletter-familles-et-territoires/newsletter-partenaires-ndeg29-novembre-2026/pensions-alimentaires-des-solutions-proposees-par-la-caf-pour-accompagner-les-parents-separes
+- https://forum-assures.ameli.fr/questions/3727559-fais-demande-carte-vitale
+- https://www.caf.fr/allocataires/caf-de-l-indre/actualites-departementales/pension-alimentaire-connaissez-vous-l-aripa
+- https://www.caf.fr/allocataires/caf-des-bouches-du-rhone/offre-de-service/vie-professionnelle/le-revenu-de-solidarite-active-rsa
+- https://www.caf.fr/allocataires/foire-aux-questions/vie-professionnelle
+- https://www.caf.fr/node/45392
 
 ## Pages inaccessibles
 Souvent un blocage des robots : vérifier à la main de temps en temps.
@@ -34,11 +47,10 @@ Souvent un blocage des robots : vérifier à la main de temps en temps.
 - https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation (HTTP Error 403: Forbidden)
 - https://www.enseignementsup-recherche.gouv.fr/fr/bo/23/Hebdo10/ESRS2234137C.htm (HTTP Error 403: Forbidden)
 - https://www.enseignementsup-recherche.gouv.fr/le-programme-erasmus-91852 (HTTP Error 403: Forbidden)
-- https://www.etudiant.gouv.fr/fr/bourses-erasmus-et-ami-67 (<urlopen error timed out>)
-- https://www.etudiant.gouv.fr/fr/comment-se-passe-l-attribution-des-logements-en-residence-73 (<urlopen error timed out>)
 - https://www.etudiant.gouv.fr/fr/complementaire-sante-mutuelles-271 (<urlopen error timed out>)
 - https://www.etudiant.gouv.fr/fr/faq-dossier-social-etudiant-dse-bourse-sur-criteres-sociaux-et-logement-crous-2238 (<urlopen error timed out>)
-- https://www.etudiant.gouv.fr/fr/impot-sur-le-revenu-qui-est-concerne-et-que-declarer-1837 (<urlopen error _ssl.c:1063: The handshake operation timed out>)
+- https://www.etudiant.gouv.fr/fr/impot-sur-le-revenu-qui-est-concerne-et-que-declarer-1837 (<urlopen error timed out>)
+- https://www.etudiant.gouv.fr/fr/live-la-cvec-2720 (<urlopen error timed out>)
 - https://www.etudiant.gouv.fr/fr/transports-en-commun-les-tarifs-reduits-1363 (<urlopen error timed out>)
 - https://www.info.gouv.fr/actualite/aah-et-handicap-allocations-droits-et-demarches-pour-en-beneficier (HTTP Error 403: Forbidden)
 - https://www.info.gouv.fr/actualite/conge-de-paternite-et-d-accueil-de-l-enfant-regles-demarches-et-evolutions-recentes (HTTP Error 403: Forbidden)
