@@ -1,6 +1,6 @@
-# Veille des sources du 2026-12-07
+# Veille des sources du 2026-12-14
 
-**Pages modifiées : 93** · pages inaccessibles : 46 · pages suivies : 331
+**Pages modifiées : 81** · pages inaccessibles : 48 · pages suivies : 331
 
 ## Pages qui ont changé
 Relire les fiches qui citent ces pages.
@@ -11,34 +11,32 @@ Relire les fiches qui citent ces pages.
 - https://caf.fr/allocataires/caf-du-var/offre-de-service/logement/je-suis-etudiant-etou-apprenti/les-etapes-cles-pour-faire-sa-demande-d-aide-au-logement
 - https://caf.fr/allocataires/caf-du-var/offre-de-service/vie-professionnelle/je-declare-mes-ressources
 - https://caf.fr/professionnels/offres-et-services/caf-des-alpes-maritimes/partenaires-locaux/newsletter-familles-et-territoires/newsletter-partenaires-ndeg29-novembre-2026/pensions-alimentaires-des-solutions-proposees-par-la-caf-pour-accompagner-les-parents-separes
-- https://code.travail.gouv.fr/contribution/les-conges-pour-evenements-familiaux/3127
-- https://code.travail.gouv.fr/contribution/quelle-peut-etre-la-duree-maximale-dun-cdd
-- https://code.travail.gouv.fr/fiche-ministere-travail/le-smic
-- https://entreprendre.service-public.gouv.fr/vosdroits/F36746
-- https://entreprendre.service-public.gouv.fr/vosdroits/F39640
 - https://entreprendre.service-public.gouv.fr/vosdroits/F86
+- https://entreprendre.service-public.gouv.fr/vosdroits/N13415
 - https://entreprendre.service-public.gouv.fr/vosdroits/R15061
 - https://forum-assures.ameli.fr/questions/3727559-fais-demande-carte-vitale
+- https://justice.gouv.fr/sites/default/files/2024-07/F1_gav_majeur_droit_commun.pdf
 - https://metropole.nantes.fr/mes-services-mon-quotidien/obtenir-et-certifier-son-identite-numerique
 - https://www.actionlogement.fr/l-aide-mobili-jeune
+- https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/epargne/livret
+- https://www.banque-france.fr/fr/a-votre-service/particuliers/droit-au-compte-bancaire
+- https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/carte-paiement
 - https://www.caf.fr/allocataires/caf-de-l-indre/actualites-departementales/pension-alimentaire-connaissez-vous-l-aripa
 - https://www.caf.fr/allocataires/caf-des-bouches-du-rhone/offre-de-service/vie-professionnelle/le-revenu-de-solidarite-active-rsa
 - https://www.caf.fr/allocataires/foire-aux-questions/vie-professionnelle
 - https://www.caf.fr/node/45392
+- https://www.campusfrance.org/en/application-higher-education-france
 - https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/a-chaque-situation-son-allocatio/quelle-est-ma-situation-professi/je-perds-ou-je-quitte-un-emploi/je-veux-demissionner-pour-un-mot.html
-- https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/lessentiel-a-savoir-sur-lallocat/ai-je-droit-a-lallocation-chomag.html
 - https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-changements-de-situation/activite-partielle-et-allocation.html
+- https://www.iledefrance.ars.sante.fr/ou-se-faire-vacciner-en-ile-de-france?rubrique=18114
 - https://www.impots.gouv.fr/recherche/premiere%20declaration
-- https://www.info-retraite.fr/portail-info/sites/PortailInformationnel/home/mon-compte-retraite-1.html
-- https://www.service-public.gouv.fr/particuliers/actualites/A14659
+- https://www.monparcourshandicap.gouv.fr/actualite/montant-aah
+- https://www.monparcourshandicap.gouv.fr/aides/lallocation-aux-adultes-handicapes-aah
 - https://www.service-public.gouv.fr/particuliers/actualites/A15264
-- https://www.service-public.gouv.fr/particuliers/actualites/A15560
 - https://www.service-public.gouv.fr/particuliers/actualites/A15617
 - https://www.service-public.gouv.fr/particuliers/actualites/A15642
-- https://www.service-public.gouv.fr/particuliers/actualites/A15760
 - https://www.service-public.gouv.fr/particuliers/actualites/A15850
 - https://www.service-public.gouv.fr/particuliers/actualites/A16091
-- https://www.service-public.gouv.fr/particuliers/actualites/A16294
 - https://www.service-public.gouv.fr/particuliers/actualites/A17180
 - https://www.service-public.gouv.fr/particuliers/actualites/A17276
 - https://www.service-public.gouv.fr/particuliers/actualites/A17364
@@ -54,28 +52,19 @@ Relire les fiches qui citent ces pages.
 - https://www.service-public.gouv.fr/particuliers/actualites/A18984
 - https://www.service-public.gouv.fr/particuliers/actualites/A18988
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F1047
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F1050
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F10705
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F10870
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F1168
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F12242
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F13723
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F14837
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F1520
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F15478
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F163
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F1604
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F1643
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F17058
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F17319
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F19030
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F1906
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F1911
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F207
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F2231
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F2265
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F2280
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F2405
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F2413
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F2417
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F2855
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F2918
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F31209
@@ -84,20 +73,19 @@ Relire les fiches qui citent ces pages.
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F31302
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F31304
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F31559
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F31615
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F31897
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F32121
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F32360
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F33423
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F33659
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F36379
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F36504/0?idFicheParent=F930
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F36511/0_0
-- https://www.service-public.gouv.fr/particuliers/vosdroits/F47157/4
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F559
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F85
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F869
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F930
 - https://www.service-public.gouv.fr/particuliers/vosdroits/F990
-- https://www.service-public.gouv.fr/particuliers/vosdroits/f18074
+- https://www.service-public.gouv.fr/particuliers/vosdroits/R11193/aide-remarque
 
 ## Pages inaccessibles
 Souvent un blocage des robots : vérifier à la main de temps en temps.
@@ -129,10 +117,13 @@ Souvent un blocage des robots : vérifier à la main de temps en temps.
 - https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation (HTTP Error 403: Forbidden)
 - https://www.enseignementsup-recherche.gouv.fr/fr/bo/23/Hebdo10/ESRS2234137C.htm (HTTP Error 403: Forbidden)
 - https://www.enseignementsup-recherche.gouv.fr/le-programme-erasmus-91852 (HTTP Error 403: Forbidden)
-- https://www.etudiant.gouv.fr/fr/faq-dossier-social-etudiant-dse-bourse-sur-criteres-sociaux-et-logement-crous-2238 (<urlopen error timed out>)
-- https://www.etudiant.gouv.fr/fr/impot-sur-le-revenu-qui-est-concerne-et-que-declarer-1837 (<urlopen error timed out>)
-- https://www.etudiant.gouv.fr/fr/live-la-cvec-2720 (<urlopen error timed out>)
-- https://www.etudiant.gouv.fr/fr/quand-la-bourse-est-elle-versee-2968 (<urlopen error timed out>)
+- https://www.etudiant.gouv.fr/fr/comment-se-passe-l-attribution-des-logements-en-residence-73 (<urlopen error [Errno 111] Connection refused>)
+- https://www.etudiant.gouv.fr/fr/complementaire-sante-mutuelles-271 (<urlopen error [Errno 111] Connection refused>)
+- https://www.etudiant.gouv.fr/fr/faq-dossier-social-etudiant-dse-bourse-sur-criteres-sociaux-et-logement-crous-2238 (<urlopen error [Errno 111] Connection refused>)
+- https://www.etudiant.gouv.fr/fr/impot-sur-le-revenu-qui-est-concerne-et-que-declarer-1837 (<urlopen error [Errno 111] Connection refused>)
+- https://www.etudiant.gouv.fr/fr/live-la-cvec-2720 (<urlopen error [Errno 111] Connection refused>)
+- https://www.etudiant.gouv.fr/fr/quand-la-bourse-est-elle-versee-2968 (<urlopen error [Errno 111] Connection refused>)
+- https://www.etudiant.gouv.fr/fr/transports-en-commun-les-tarifs-reduits-1363 (<urlopen error [Errno 111] Connection refused>)
 - https://www.info.gouv.fr/actualite/aah-et-handicap-allocations-droits-et-demarches-pour-en-beneficier (HTTP Error 403: Forbidden)
 - https://www.info.gouv.fr/actualite/conge-de-paternite-et-d-accueil-de-l-enfant-regles-demarches-et-evolutions-recentes (HTTP Error 403: Forbidden)
 - https://www.info.gouv.fr/actualite/une-plateforme-pour-connaitre-le-nombre-de-points-restant-sur-le-permis-de-conduire (HTTP Error 403: Forbidden)
@@ -140,7 +131,6 @@ Souvent un blocage des robots : vérifier à la main de temps en temps.
 - https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/l-aide-la-mobilite-parcoursup-1667-1667 (HTTP Error 403: Forbidden)
 - https://www.plus.transformation.gouv.fr/experiences/5586761_tribunal-judiciaire-de-bordeaux-pole-protection-et-proximite-service-de-la (HTTP Error 403: Forbidden)
 - https://www.plus.transformation.gouv.fr/experiences/6563416_vol-ou-perte-a-letranger (HTTP Error 403: Forbidden)
-- https://www.sante.fr/node/11593927 (HTTP Error 500: Internal Server Error)
 - https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/declaration-prealable-embauche.html ([Errno 104] Connection reset by peer)
 - https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html ([Errno 104] Connection reset by peer)
 - https://www.urssaf.fr/accueil/employeur/gerer-entreprise/paiement-des-cotisations.html ([Errno 104] Connection reset by peer)
